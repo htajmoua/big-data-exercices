@@ -1,0 +1,33 @@
+# Données générées (recréées via data/generate_data.py)
+data/*.csv
+data/*.jsonl
+data/*.parquet
+data/warehouse/
+data/*.duckdb
+
+# Assets de slides générés (recréés via generate_assets.py)
+slides/*/assets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Sorties locales des TPs (recréées en exécutant les notebooks)
+**/tps/*/out/
+**/tps/*/stream_input/
+**/tps/*/chk/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store

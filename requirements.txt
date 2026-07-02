@@ -1,0 +1,41 @@
+# Installation alternative via pip (voir aussi environment.yml pour Conda).
+# Spark nécessite Java 17+ installé séparément (https://adoptium.net).
+
+# Coeur scientifique
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pyarrow>=15.0
+
+# Stockage & requêtage type Big Data en local
+duckdb>=0.10
+fastparquet>=2024.2
+
+# Calcul distribué (mode local)
+pyspark>=3.5
+
+# Streaming (client Kafka Python)
+confluent-kafka>=2.3
+
+# Machine learning
+scikit-learn>=1.4
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# Tableaux de bord
+streamlit>=1.33
+
+# Notebooks
+jupyterlab>=4.0
+ipywidgets>=8.1
+tqdm>=4.66
+
+# Génération de données réalistes
+faker>=24.0
+
+# Génération des illustrations des slides (dataviz du module 5)
+networkx>=3.0
+geopandas>=0.14
